@@ -108,13 +108,13 @@ export class ContactsComponent implements OnInit, OnDestroy {
         tap(() => {
           this.showMessage = true;
           this.successMessage = [
-            { severity: "success", summary: "Email sent successfully!" },
+            // { severity: "success", summary: "Email sent successfully!" },
           ];
         }),
         catchError(() => {
           this.showMessage = true;
           this.errorMessage = [
-            { severity: "error", detail: "Error sending email" },
+            // { severity: "error", detail: "Error sending email" },
           ];
           return of(null);
         }),
